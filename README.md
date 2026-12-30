@@ -1,2 +1,2 @@
 # dispatchlens
-A delivery schedule and workload analysis sysem
+A delivery schedule and workload analysis system
